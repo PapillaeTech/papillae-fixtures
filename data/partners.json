@@ -1,0 +1,248 @@
+{
+    "partners": [
+        {
+            "id": "coinsph",
+            "name": "Coins.ph",
+            "type": "offramp",
+            "supportedCorridors": [
+                "USD-PHP"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "solana"
+            ],
+            "payoutMethods": [
+                "gcash",
+                "instapay",
+                "bank_transfer",
+                "cash_pickup"
+            ],
+            "feeStructure": {
+                "baseBps": 50,
+                "minFeeUSD": 0.50,
+                "maxFeeUSD": 25.00
+            },
+            "settlementTime": {
+                "typicalMs": 120000,
+                "maxMs": 1800000
+            },
+            "apiBaseUrl": "https://api.coins.ph/v1",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.956,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "yellowcard",
+            "name": "Yellow Card",
+            "type": "offramp",
+            "supportedCorridors": [
+                "USD-NGN",
+                "USD-KES",
+                "USD-GHS"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "solana",
+                "base"
+            ],
+            "payoutMethods": [
+                "bank_transfer",
+                "mpesa",
+                "mtn_mobile_money"
+            ],
+            "feeStructure": {
+                "baseBps": 65,
+                "minFeeUSD": 1.00,
+                "maxFeeUSD": 50.00
+            },
+            "settlementTime": {
+                "typicalMs": 300000,
+                "maxMs": 3600000
+            },
+            "apiBaseUrl": "https://api.yellowcard.io/v1",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.928,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "bitso",
+            "name": "Bitso",
+            "type": "offramp",
+            "supportedCorridors": [
+                "USD-MXN"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "base"
+            ],
+            "payoutMethods": [
+                "spei",
+                "codi"
+            ],
+            "feeStructure": {
+                "baseBps": 45,
+                "minFeeUSD": 0.50,
+                "maxFeeUSD": 30.00
+            },
+            "settlementTime": {
+                "typicalMs": 90000,
+                "maxMs": 1200000
+            },
+            "apiBaseUrl": "https://api.bitso.com/v3",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.971,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "circle_cctp",
+            "name": "Circle CCTP",
+            "type": "bridge",
+            "supportedCorridors": [
+                "*"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "solana",
+                "base",
+                "arbitrum"
+            ],
+            "payoutMethods": [],
+            "feeStructure": {
+                "baseBps": 5,
+                "minFeeUSD": 0.10,
+                "maxFeeUSD": 5.00
+            },
+            "settlementTime": {
+                "typicalMs": 45000,
+                "maxMs": 300000
+            },
+            "apiBaseUrl": "https://api.circle.com/v2",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.97,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "wormhole",
+            "name": "Wormhole",
+            "type": "bridge",
+            "supportedCorridors": [
+                "*"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "solana",
+                "polygon",
+                "base",
+                "arbitrum"
+            ],
+            "payoutMethods": [],
+            "feeStructure": {
+                "baseBps": 8,
+                "minFeeUSD": 0.20,
+                "maxFeeUSD": 10.00
+            },
+            "settlementTime": {
+                "typicalMs": 180000,
+                "maxMs": 600000
+            },
+            "apiBaseUrl": "https://api.wormhole.com/v1",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.91,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "across_protocol",
+            "name": "Across Protocol",
+            "type": "bridge",
+            "supportedCorridors": [
+                "*"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "base",
+                "arbitrum"
+            ],
+            "payoutMethods": [],
+            "feeStructure": {
+                "baseBps": 12,
+                "minFeeUSD": 0.30,
+                "maxFeeUSD": 15.00
+            },
+            "settlementTime": {
+                "typicalMs": 90000,
+                "maxMs": 300000
+            },
+            "apiBaseUrl": "https://api.across.to/v1",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.89,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        },
+        {
+            "id": "stargate",
+            "name": "Stargate Finance",
+            "type": "bridge",
+            "supportedCorridors": [
+                "*"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "polygon",
+                "arbitrum"
+            ],
+            "payoutMethods": [],
+            "feeStructure": {
+                "baseBps": 15,
+                "minFeeUSD": 0.50,
+                "maxFeeUSD": 20.00
+            },
+            "settlementTime": {
+                "typicalMs": 300000,
+                "maxMs": 900000
+            },
+            "apiBaseUrl": "https://api.stargate.finance/v1",
+            "isActive": true,
+            "healthStatus": "degraded",
+            "successRate24h": 0.72,
+            "lastHealthCheck": "2026-03-06T09:00:00Z",
+            "_note": "DEGRADED — 72% success rate"
+        },
+        {
+            "id": "allbridge",
+            "name": "Allbridge",
+            "type": "bridge",
+            "supportedCorridors": [
+                "*"
+            ],
+            "supportedChains": [
+                "ethereum",
+                "solana"
+            ],
+            "payoutMethods": [],
+            "feeStructure": {
+                "baseBps": 10,
+                "minFeeUSD": 0.20,
+                "maxFeeUSD": 12.00
+            },
+            "settlementTime": {
+                "typicalMs": 240000,
+                "maxMs": 600000
+            },
+            "apiBaseUrl": "https://api.allbridge.io/v1",
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.88,
+            "lastHealthCheck": "2026-03-06T09:00:00Z"
+        }
+    ]
+}

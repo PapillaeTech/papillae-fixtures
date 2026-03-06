@@ -1,0 +1,1394 @@
+{
+    "amlResults": [
+        {
+            "id": "aml_001",
+            "walletAddress": "0x4a9e8f2c1d3b7e6a9f0c4d2b8e1a3f7c9d0e5b2a",
+            "accountId": "acc_001",
+            "checkType": "FULL",
+            "timestamp": "2026-02-10T09:15:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.08,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-10T09:15:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-10T09:15:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 5,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-10T09:15:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_001",
+                "checkedAt": "2026-01-15T09:22:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:8f4e2c1a9b3d7f5e0c8a2b6d4f1e9c7b5a3d1f8e6c4b2a0d9f7e5c3b1a9d7f5",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_001.json"
+        },
+        {
+            "id": "aml_002",
+            "walletAddress": "0x7c3da8f1e4b2c6d9a0f3e8b5c1d4a7f0e2b9c6d3",
+            "accountId": "acc_002",
+            "checkType": "FULL",
+            "timestamp": "2026-02-12T14:30:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.12,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-12T14:30:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-12T14:30:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 8,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-12T14:30:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_002",
+                "checkedAt": "2026-01-20T14:11:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 200,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:3b1d9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_002.json"
+        },
+        {
+            "id": "aml_003",
+            "walletAddress": "0x9f1cb3e5a7d2f4c8b0e6a3d9c2f7b4e1a8d5c2f9",
+            "accountId": "acc_003",
+            "checkType": "FULL",
+            "timestamp": "2026-02-08T11:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.05,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-08T11:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-08T11:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 3,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-08T11:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "enhanced",
+                "provider": "persona",
+                "sessionId": "sess_persona_003",
+                "checkedAt": "2026-01-05T11:00:00Z"
+            },
+            "travelRule": {
+                "required": true,
+                "threshold": 1000,
+                "transferAmount": 1500,
+                "reason": "ABOVE_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_003.json"
+        },
+        {
+            "id": "aml_004",
+            "walletAddress": "0x2b7ac4f8e1d3b6a9f2e5c8b1d4a7f0e3c6b9d2a5",
+            "accountId": "acc_004",
+            "checkType": "FULL",
+            "timestamp": "2026-02-14T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.15,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-14T10:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-14T10:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 12,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-14T10:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "basic",
+                "provider": "persona",
+                "sessionId": "sess_persona_004",
+                "checkedAt": "2026-02-01T09:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 150,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_004.json"
+        },
+        {
+            "id": "aml_005",
+            "walletAddress": "0x5e8f4a2c7d1b9e3f6a8c0d5b2e4f7a1c3d9e6b8f",
+            "accountId": "acc_005",
+            "checkType": "FULL",
+            "timestamp": "2026-02-11T15:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.09,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-11T15:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-11T15:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 6,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-11T15:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_005",
+                "checkedAt": "2026-01-25T16:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_005.json"
+        },
+        {
+            "id": "aml_006",
+            "walletAddress": "0x3a2c8f1e5b7d4a9f2c6e0b3d8a1f4c7e9b2d5a8f",
+            "accountId": "acc_006",
+            "checkType": "FULL",
+            "timestamp": "2026-02-09T12:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.07,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-09T12:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-09T12:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 4,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-09T12:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_006",
+                "checkedAt": "2026-01-12T10:30:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 350,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_006.json"
+        },
+        {
+            "id": "aml_007",
+            "walletAddress": "0x6d4e8f2a1c3b5d7f9a0e2c4b6d8f1a3c5e7b9d0a",
+            "accountId": "acc_007",
+            "checkType": "FULL",
+            "timestamp": "2026-02-13T09:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.11,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-13T09:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-13T09:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 7,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-13T09:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_007",
+                "checkedAt": "2026-02-03T11:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 150,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_007.json"
+        },
+        {
+            "id": "aml_008",
+            "walletAddress": "0xa1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+            "accountId": "acc_008",
+            "checkType": "FULL",
+            "timestamp": "2026-02-10T14:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.06,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-10T14:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-10T14:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 4,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-10T14:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_008",
+                "checkedAt": "2026-01-18T08:45:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_008.json"
+        },
+        {
+            "id": "aml_009",
+            "walletAddress": "0xb2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1",
+            "accountId": "acc_009",
+            "checkType": "FULL",
+            "timestamp": "2026-02-12T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.14,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-12T10:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-12T10:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 10,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-12T10:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_009",
+                "checkedAt": "2026-01-22T13:20:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_009.json"
+        },
+        {
+            "id": "aml_010",
+            "walletAddress": "0xc3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2",
+            "accountId": "acc_010",
+            "checkType": "FULL",
+            "timestamp": "2026-02-08T16:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.03,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-08T16:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-08T16:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 2,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-08T16:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "enhanced",
+                "provider": "persona",
+                "sessionId": "sess_persona_010",
+                "checkedAt": "2026-01-08T15:00:00Z"
+            },
+            "travelRule": {
+                "required": true,
+                "threshold": 1000,
+                "transferAmount": 1200,
+                "reason": "ABOVE_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_010.json"
+        },
+        {
+            "id": "aml_011",
+            "walletAddress": "0xd4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3",
+            "accountId": "acc_011",
+            "checkType": "FULL",
+            "timestamp": "2026-02-15T09:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.18,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-15T09:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-15T09:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 15,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-15T09:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "basic",
+                "provider": "persona",
+                "sessionId": "sess_persona_011",
+                "checkedAt": "2026-02-05T10:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 150,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_011.json"
+        },
+        {
+            "id": "aml_012",
+            "walletAddress": "0xe5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4",
+            "accountId": "acc_012",
+            "checkType": "FULL",
+            "timestamp": "2026-02-11T11:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.10,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-11T11:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-11T11:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 7,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-11T11:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_012",
+                "checkedAt": "2026-01-28T09:30:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_012.json"
+        },
+        {
+            "id": "aml_013",
+            "walletAddress": "0xf6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5",
+            "accountId": "acc_013",
+            "checkType": "FULL",
+            "timestamp": "2026-02-07T14:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.04,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-07T14:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-07T14:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 3,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-07T14:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "enhanced",
+                "provider": "persona",
+                "sessionId": "sess_persona_013",
+                "checkedAt": "2026-01-03T14:00:00Z"
+            },
+            "travelRule": {
+                "required": true,
+                "threshold": 1000,
+                "transferAmount": 2000,
+                "reason": "ABOVE_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_013.json"
+        },
+        {
+            "id": "aml_014",
+            "walletAddress": "0xa7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6",
+            "accountId": "acc_014",
+            "checkType": "FULL",
+            "timestamp": "2026-02-13T16:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.20,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-13T16:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-13T16:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 18,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-13T16:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_014",
+                "checkedAt": "2026-02-01T16:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_014.json"
+        },
+        {
+            "id": "aml_015",
+            "walletAddress": "0xb8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7",
+            "accountId": "acc_015",
+            "checkType": "FULL",
+            "timestamp": "2026-02-10T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.13,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-10T10:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-10T10:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 9,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-10T10:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_015",
+                "checkedAt": "2026-01-30T11:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_015.json"
+        },
+        {
+            "id": "aml_016",
+            "walletAddress": "0xc9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8",
+            "accountId": "acc_016",
+            "checkType": "FULL",
+            "timestamp": "2026-02-09T09:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.16,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-09T09:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-09T09:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 11,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-09T09:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_016",
+                "checkedAt": "2026-01-25T09:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_016.json"
+        },
+        {
+            "id": "aml_017",
+            "walletAddress": "0xd0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9",
+            "accountId": "acc_017",
+            "checkType": "FULL",
+            "timestamp": "2026-02-11T14:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.22,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-11T14:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-11T14:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 20,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-11T14:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_017",
+                "checkedAt": "2026-01-15T12:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 350,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_017.json"
+        },
+        {
+            "id": "aml_018",
+            "walletAddress": "0xe1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0",
+            "accountId": "acc_018",
+            "checkType": "FULL",
+            "timestamp": "2026-02-15T11:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.25,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-15T11:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-15T11:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 22,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-15T11:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "basic",
+                "provider": "persona",
+                "sessionId": "sess_persona_018",
+                "checkedAt": "2026-02-08T10:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 200,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_018.json"
+        },
+        {
+            "id": "aml_019",
+            "walletAddress": "0xf2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1",
+            "accountId": "acc_019",
+            "checkType": "FULL",
+            "timestamp": "2026-02-10T12:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.09,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-10T12:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-10T12:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 6,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-10T12:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_019",
+                "checkedAt": "2026-01-20T08:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_019.json"
+        },
+        {
+            "id": "aml_020",
+            "walletAddress": "0xa3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2",
+            "accountId": "acc_020",
+            "checkType": "FULL",
+            "timestamp": "2026-02-12T15:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "PASS",
+                "provider": "amlbot",
+                "riskScore": 0.35,
+                "riskCategory": "LOW",
+                "flags": [],
+                "checkedAt": "2026-02-12T15:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-12T15:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 30,
+                "riskCategory": "LOW",
+                "exposures": [],
+                "checkedAt": "2026-02-12T15:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_020",
+                "checkedAt": "2026-01-22T14:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "ALLOW",
+            "proofHash": "sha256:b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_020.json"
+        },
+        {
+            "id": "aml_flagged_001",
+            "walletAddress": "0xDEADBEEF1234567890abcdef1234567890abcdef",
+            "accountId": "acc_aml_001",
+            "checkType": "FULL",
+            "timestamp": "2026-02-15T16:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "FAIL",
+                "provider": "amlbot",
+                "riskScore": 0.87,
+                "riskCategory": "HIGH",
+                "flags": [
+                    {
+                        "type": "VELOCITY_STRUCTURING",
+                        "detail": "47 transfers in 30 days, median amount $529 (structured below $1000 threshold)",
+                        "severity": "HIGH"
+                    },
+                    {
+                        "type": "PATTERN_MATCH",
+                        "detail": "Transfer pattern matches known structuring behavior",
+                        "severity": "HIGH"
+                    }
+                ],
+                "checkedAt": "2026-02-15T16:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-15T16:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 82,
+                "riskCategory": "HIGH",
+                "exposures": [
+                    {
+                        "category": "HIGH_RISK_EXCHANGE",
+                        "percentage": 35
+                    },
+                    {
+                        "category": "PEER_TO_PEER",
+                        "percentage": 28
+                    }
+                ],
+                "checkedAt": "2026-02-15T16:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_aml_001",
+                "checkedAt": "2026-01-08T09:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 529,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "DENY",
+            "denyReason": "HIGH_RISK_AML_FLAGS: velocity structuring detected, high Chainalysis risk score 82",
+            "proofHash": "sha256:9c7e5a3d1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f7e5c3a1b9f",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_flagged_001.json"
+        },
+        {
+            "id": "aml_flagged_002",
+            "walletAddress": "0xCAFEBABE9876543210fedcba9876543210fedcba",
+            "accountId": "acc_aml_003",
+            "checkType": "FULL",
+            "timestamp": "2026-02-14T14:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "FAIL",
+                "provider": "amlbot",
+                "riskScore": 0.79,
+                "riskCategory": "HIGH",
+                "flags": [
+                    {
+                        "type": "ROUND_TRIPPING",
+                        "detail": "Funds sent to Mexico routed back through different accounts within 48 hours",
+                        "severity": "HIGH"
+                    }
+                ],
+                "checkedAt": "2026-02-14T14:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-14T14:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 79,
+                "riskCategory": "HIGH",
+                "exposures": [
+                    {
+                        "category": "HIGH_RISK_EXCHANGE",
+                        "percentage": 22
+                    },
+                    {
+                        "category": "CROSS_BORDER_ROUNDTRIP",
+                        "percentage": 40
+                    }
+                ],
+                "checkedAt": "2026-02-14T14:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_aml_003",
+                "checkedAt": "2026-01-12T08:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 800,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "DENY",
+            "denyReason": "HIGH_RISK_AML_FLAGS: round tripping pattern detected"
+        },
+        {
+            "id": "aml_sanctions_001",
+            "walletAddress": "0xSANCTIONED000000000000000000000000000001",
+            "accountId": null,
+            "checkType": "SANCTIONS_ONLY",
+            "timestamp": "2026-02-01T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "NOT_RUN",
+                "reason": "SANCTIONS_CHECK_FAILED_FIRST"
+            },
+            "sanctionsCheck": {
+                "result": "MATCH",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": true,
+                "matchDetails": {
+                    "list": "OFAC_SDN",
+                    "entityName": "TEST SANCTIONED ENTITY",
+                    "entityId": "SDN_TEST_001",
+                    "confidence": 1.0
+                },
+                "checkedAt": "2026-02-01T10:00:01Z"
+            },
+            "onChainRisk": {
+                "result": "NOT_RUN"
+            },
+            "kycCheck": {
+                "result": "NOT_RUN"
+            },
+            "travelRule": {
+                "required": false
+            },
+            "finalDecision": "DENY",
+            "denyReason": "SANCTIONS_MATCH: address matches OFAC SDN list entry SDN_TEST_001",
+            "proofHash": "sha256:1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_sanctions_001.json"
+        },
+        {
+            "id": "aml_sanctions_002",
+            "walletAddress": "SANCTIONED_SOL_ADDRESS_111111111111111111",
+            "accountId": null,
+            "checkType": "SANCTIONS_ONLY",
+            "timestamp": "2026-02-02T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "NOT_RUN",
+                "reason": "SANCTIONS_CHECK_FAILED_FIRST"
+            },
+            "sanctionsCheck": {
+                "result": "MATCH",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": true,
+                "matchDetails": {
+                    "list": "OFAC_SDN",
+                    "entityName": "TEST SANCTIONED ENTITY GAMMA",
+                    "entityId": "SDN_TEST_SOL_001",
+                    "confidence": 1.0
+                },
+                "checkedAt": "2026-02-02T10:00:01Z"
+            },
+            "onChainRisk": {
+                "result": "NOT_RUN"
+            },
+            "kycCheck": {
+                "result": "NOT_RUN"
+            },
+            "travelRule": {
+                "required": false
+            },
+            "finalDecision": "DENY",
+            "denyReason": "SANCTIONS_MATCH: address matches OFAC SDN list entry SDN_TEST_SOL_001"
+        },
+        {
+            "id": "aml_sanctions_003",
+            "walletAddress": "0xSANCTIONED000000000000000000000000000003",
+            "accountId": null,
+            "checkType": "SANCTIONS_ONLY",
+            "timestamp": "2026-02-03T10:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "NOT_RUN",
+                "reason": "SANCTIONS_CHECK_FAILED_FIRST"
+            },
+            "sanctionsCheck": {
+                "result": "MATCH",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": true,
+                "matchDetails": {
+                    "list": "EU_SANCTIONS",
+                    "entityName": "TEST SANCTIONED ENTITY DELTA",
+                    "entityId": "EU_TEST_001",
+                    "confidence": 1.0
+                },
+                "checkedAt": "2026-02-03T10:00:01Z"
+            },
+            "onChainRisk": {
+                "result": "NOT_RUN"
+            },
+            "kycCheck": {
+                "result": "NOT_RUN"
+            },
+            "travelRule": {
+                "required": false
+            },
+            "finalDecision": "DENY",
+            "denyReason": "SANCTIONS_MATCH: address matches EU sanctions list entry EU_TEST_001"
+        },
+        {
+            "id": "aml_manual_001",
+            "walletAddress": "0xBAD1ADDR5678901234abcdef5678901234abcdef",
+            "accountId": "acc_aml_002",
+            "checkType": "FULL",
+            "timestamp": "2026-02-14T11:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "MANUAL_REVIEW",
+                "provider": "amlbot",
+                "riskScore": 0.51,
+                "riskCategory": "MEDIUM",
+                "flags": [
+                    {
+                        "type": "MIXER_EXPOSURE",
+                        "detail": "12% exposure to known mixing service via 2-hop analysis",
+                        "severity": "MEDIUM"
+                    }
+                ],
+                "checkedAt": "2026-02-14T11:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-14T11:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 74,
+                "riskCategory": "HIGH",
+                "exposures": [
+                    {
+                        "category": "MIXER",
+                        "percentage": 12
+                    },
+                    {
+                        "category": "GAMBLING",
+                        "percentage": 8
+                    }
+                ],
+                "checkedAt": "2026-02-14T11:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "basic",
+                "provider": "persona",
+                "sessionId": "sess_persona_aml_002",
+                "checkedAt": "2026-01-30T12:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 300,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "MANUAL_REVIEW",
+            "reviewReason": "Chainalysis score 74 (HIGH) with mixer exposure. Requires manual compliance officer review.",
+            "proofHash": "sha256:4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_manual_001.json"
+        },
+        {
+            "id": "aml_manual_002",
+            "walletAddress": "0xb0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+            "accountId": "acc_027",
+            "checkType": "FULL",
+            "timestamp": "2026-02-13T11:00:00Z",
+            "policyVersion": "v2.1.0",
+            "amlCheck": {
+                "result": "MANUAL_REVIEW",
+                "provider": "amlbot",
+                "riskScore": 0.58,
+                "riskCategory": "MEDIUM",
+                "flags": [
+                    {
+                        "type": "HIGH_VOLUME",
+                        "detail": "50 transfers in 60 days, total volume $25,000",
+                        "severity": "MEDIUM"
+                    },
+                    {
+                        "type": "UNUSUAL_PATTERN",
+                        "detail": "Transfers increasing in frequency and amount",
+                        "severity": "MEDIUM"
+                    }
+                ],
+                "checkedAt": "2026-02-13T11:00:01Z"
+            },
+            "sanctionsCheck": {
+                "result": "CLEAR",
+                "listsChecked": [
+                    "OFAC_SDN",
+                    "UN_CONSOLIDATED",
+                    "EU_SANCTIONS",
+                    "HMRC_HMT"
+                ],
+                "matchFound": false,
+                "checkedAt": "2026-02-13T11:00:02Z"
+            },
+            "onChainRisk": {
+                "provider": "chainalysis",
+                "riskScore": 62,
+                "riskCategory": "MEDIUM",
+                "exposures": [
+                    {
+                        "category": "PEER_TO_PEER",
+                        "percentage": 45
+                    }
+                ],
+                "checkedAt": "2026-02-13T11:00:03Z"
+            },
+            "kycCheck": {
+                "result": "VERIFIED",
+                "tier": "standard",
+                "provider": "persona",
+                "sessionId": "sess_persona_027",
+                "checkedAt": "2026-01-08T12:00:00Z"
+            },
+            "travelRule": {
+                "required": false,
+                "threshold": 1000,
+                "transferAmount": 500,
+                "reason": "BELOW_THRESHOLD"
+            },
+            "finalDecision": "MANUAL_REVIEW",
+            "reviewReason": "High volume pattern with increasing frequency. Chainalysis 62. Requires review.",
+            "proofHash": "sha256:5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e",
+            "proofStorageRef": "s3://papillae-compliance/proofs/aml_manual_002.json"
+        }
+    ]
+}

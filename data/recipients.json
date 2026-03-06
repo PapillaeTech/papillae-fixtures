@@ -1,0 +1,783 @@
+{
+    "recipients": [
+        {
+            "id": "rec_php_001",
+            "label": "Maria Santos (Mom)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Maria",
+            "lastName": "Santos",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639171234567",
+                "accountName": "Maria C. Santos"
+            },
+            "linkedAccountId": "acc_001",
+            "isVerified": true,
+            "totalReceived": 14,
+            "totalAmountPHP": 231000
+        },
+        {
+            "id": "rec_php_002",
+            "label": "Jose Reyes (Brother)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Jose",
+            "lastName": "Reyes",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "BDO Unibank",
+                "accountNumber": "1234567890",
+                "accountName": "Jose A. Reyes",
+                "routingCode": "BDO"
+            },
+            "linkedAccountId": "acc_004",
+            "isVerified": true,
+            "totalReceived": 3,
+            "totalAmountPHP": 16500
+        },
+        {
+            "id": "rec_php_003",
+            "label": "Lita Villanueva (Aunt)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Lita",
+            "lastName": "Villanueva",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639181234568",
+                "accountName": "Lita D. Villanueva"
+            },
+            "linkedAccountId": "acc_008",
+            "isVerified": true,
+            "totalReceived": 18,
+            "totalAmountPHP": 297000
+        },
+        {
+            "id": "rec_php_004",
+            "label": "Ramon Dela Cruz (Dad)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Ramon",
+            "lastName": "Dela Cruz",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Metrobank",
+                "accountNumber": "2345678901",
+                "accountName": "Ramon P. Dela Cruz",
+                "routingCode": "MBTC"
+            },
+            "linkedAccountId": "acc_007",
+            "isVerified": true,
+            "totalReceived": 6,
+            "totalAmountPHP": 99000
+        },
+        {
+            "id": "rec_php_005",
+            "label": "Rosario Cruz (Grandmother)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Rosario",
+            "lastName": "Cruz",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639191234569",
+                "accountName": "Rosario M. Cruz"
+            },
+            "linkedAccountId": "acc_011",
+            "isVerified": true,
+            "totalReceived": 2,
+            "totalAmountPHP": 16500
+        },
+        {
+            "id": "rec_php_006",
+            "label": "Marites Ramos (Sister)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Marites",
+            "lastName": "Ramos",
+            "payoutMethod": "instapay",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "UnionBank",
+                "accountNumber": "3456789012",
+                "accountName": "Marites L. Ramos",
+                "routingCode": "UBP"
+            },
+            "linkedAccountId": "acc_014",
+            "isVerified": true,
+            "totalReceived": 4,
+            "totalAmountPHP": 66000
+        },
+        {
+            "id": "rec_php_007",
+            "label": "Elena Santos (Sister)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Elena",
+            "lastName": "Santos",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "BPI",
+                "accountNumber": "4567890123",
+                "accountName": "Elena C. Santos",
+                "routingCode": "BPI"
+            },
+            "linkedAccountId": "acc_019",
+            "isVerified": true,
+            "totalReceived": 10,
+            "totalAmountPHP": 165000
+        },
+        {
+            "id": "rec_php_008",
+            "label": "Roberto Bautista (Uncle)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Roberto",
+            "lastName": "Bautista",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639201234570",
+                "accountName": "Roberto F. Bautista"
+            },
+            "linkedAccountId": "acc_021",
+            "isVerified": true,
+            "totalReceived": 2,
+            "totalAmountPHP": 22000
+        },
+        {
+            "id": "rec_php_009",
+            "label": "Cynthia Martinez (Friend)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Cynthia",
+            "lastName": "Martinez",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "PNB",
+                "accountNumber": "5678901234",
+                "accountName": "Cynthia R. Martinez",
+                "routingCode": "PNB"
+            },
+            "linkedAccountId": "acc_025",
+            "isVerified": true,
+            "totalReceived": 20,
+            "totalAmountPHP": 330000
+        },
+        {
+            "id": "rec_php_010",
+            "label": "Jun Aquino (Cousin)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Jun",
+            "lastName": "Aquino",
+            "payoutMethod": "instapay",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Landbank",
+                "accountNumber": "6789012345",
+                "accountName": "Jun G. Aquino",
+                "routingCode": "LBP"
+            },
+            "linkedAccountId": "acc_025",
+            "isVerified": true,
+            "totalReceived": 5,
+            "totalAmountPHP": 82500
+        },
+        {
+            "id": "rec_php_011",
+            "label": "Amor Reyes (Niece)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Amor",
+            "lastName": "Reyes",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639211234571",
+                "accountName": "Amor T. Reyes"
+            },
+            "linkedAccountId": "acc_004",
+            "isVerified": true,
+            "totalReceived": 1,
+            "totalAmountPHP": 5500
+        },
+        {
+            "id": "rec_php_012",
+            "label": "Jun Villanueva (Nephew)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Jun",
+            "lastName": "Villanueva",
+            "payoutMethod": "gcash",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "GCash",
+                "mobileNumber": "+639221234572",
+                "accountName": "Jun E. Villanueva"
+            },
+            "linkedAccountId": "acc_008",
+            "isVerified": true,
+            "totalReceived": 8,
+            "totalAmountPHP": 132000
+        },
+        {
+            "id": "rec_php_013",
+            "label": "Lorna Dela Cruz (Mom)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Lorna",
+            "lastName": "Dela Cruz",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "RCBC",
+                "accountNumber": "7890123456",
+                "accountName": "Lorna S. Dela Cruz",
+                "routingCode": "RCBC"
+            },
+            "linkedAccountId": "acc_007",
+            "isVerified": true,
+            "totalReceived": 3,
+            "totalAmountPHP": 49500
+        },
+        {
+            "id": "rec_php_014",
+            "label": "Patrick Santos (Brother)",
+            "country": "PH",
+            "currency": "PHP",
+            "firstName": "Patrick",
+            "lastName": "Santos",
+            "payoutMethod": "instapay",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Security Bank",
+                "accountNumber": "8901234567",
+                "accountName": "Patrick C. Santos",
+                "routingCode": "SECB"
+            },
+            "linkedAccountId": "acc_001",
+            "isVerified": true,
+            "totalReceived": 6,
+            "totalAmountPHP": 99000
+        },
+        {
+            "id": "rec_ngn_001",
+            "label": "Chioma Okonkwo (Sister)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Chioma",
+            "lastName": "Okonkwo",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "GTBank",
+                "accountNumber": "0123456789",
+                "accountName": "Chioma O. Okonkwo",
+                "bankCode": "058"
+            },
+            "linkedAccountId": "acc_002",
+            "isVerified": true,
+            "totalReceived": 8,
+            "totalAmountNGN": 4200000
+        },
+        {
+            "id": "rec_ngn_002",
+            "label": "Chukwudi Eze (Dad)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Chukwudi",
+            "lastName": "Eze",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Access Bank",
+                "accountNumber": "0987654321",
+                "accountName": "Chukwudi P. Eze",
+                "bankCode": "044"
+            },
+            "linkedAccountId": "acc_005",
+            "isVerified": true,
+            "totalReceived": 11,
+            "totalAmountNGN": 5500000
+        },
+        {
+            "id": "rec_ngn_003",
+            "label": "Funke Adeyemi (Mom)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Funke",
+            "lastName": "Adeyemi",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Zenith Bank",
+                "accountNumber": "1098765432",
+                "accountName": "Funke A. Adeyemi",
+                "bankCode": "057"
+            },
+            "linkedAccountId": "acc_009",
+            "isVerified": true,
+            "totalReceived": 5,
+            "totalAmountNGN": 2500000
+        },
+        {
+            "id": "rec_ngn_004",
+            "label": "Ifeanyi Nwosu (Brother)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Ifeanyi",
+            "lastName": "Nwosu",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "UBA",
+                "accountNumber": "2109876543",
+                "accountName": "Ifeanyi C. Nwosu",
+                "bankCode": "033"
+            },
+            "linkedAccountId": "acc_012",
+            "isVerified": true,
+            "totalReceived": 9,
+            "totalAmountNGN": 4500000
+        },
+        {
+            "id": "rec_ngn_005",
+            "label": "Ngozi Okafor (Wife)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Ngozi",
+            "lastName": "Okafor",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "First Bank",
+                "accountNumber": "3210987654",
+                "accountName": "Ngozi E. Okafor",
+                "bankCode": "011"
+            },
+            "linkedAccountId": "acc_022",
+            "isVerified": true,
+            "totalReceived": 42,
+            "totalAmountNGN": 21000000
+        },
+        {
+            "id": "rec_ngn_006",
+            "label": "Amaka Okoro (Sister)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Amaka",
+            "lastName": "Okoro",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "GTBank",
+                "accountNumber": "4321098765",
+                "accountName": "Amaka I. Okoro",
+                "bankCode": "058"
+            },
+            "linkedAccountId": "acc_018",
+            "isVerified": true,
+            "totalReceived": 1,
+            "totalAmountNGN": 320000
+        },
+        {
+            "id": "rec_ngn_007",
+            "label": "Emeka Umeh (Cousin)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Emeka",
+            "lastName": "Umeh",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Access Bank",
+                "accountNumber": "5432109876",
+                "accountName": "Emeka P. Umeh",
+                "bankCode": "044"
+            },
+            "linkedAccountId": "acc_026",
+            "isVerified": true,
+            "totalReceived": 3,
+            "totalAmountNGN": 1200000
+        },
+        {
+            "id": "rec_ngn_008",
+            "label": "Nneka Okonkwo (Mom)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Nneka",
+            "lastName": "Okonkwo",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Zenith Bank",
+                "accountNumber": "6543210987",
+                "accountName": "Nneka R. Okonkwo",
+                "bankCode": "057"
+            },
+            "linkedAccountId": "acc_002",
+            "isVerified": true,
+            "totalReceived": 4,
+            "totalAmountNGN": 2100000
+        },
+        {
+            "id": "rec_ngn_009",
+            "label": "Tunde Eze (Brother)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Tunde",
+            "lastName": "Eze",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "UBA",
+                "accountNumber": "7654321098",
+                "accountName": "Tunde G. Eze",
+                "bankCode": "033"
+            },
+            "linkedAccountId": "acc_005",
+            "isVerified": true,
+            "totalReceived": 6,
+            "totalAmountNGN": 3000000
+        },
+        {
+            "id": "rec_ngn_010",
+            "label": "Blessing Adeyemi (Aunt)",
+            "country": "NG",
+            "currency": "NGN",
+            "firstName": "Blessing",
+            "lastName": "Adeyemi",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "First Bank",
+                "accountNumber": "8765432109",
+                "accountName": "Blessing F. Adeyemi",
+                "bankCode": "011"
+            },
+            "linkedAccountId": "acc_009",
+            "isVerified": true,
+            "totalReceived": 2,
+            "totalAmountNGN": 1000000
+        },
+        {
+            "id": "rec_mxn_001",
+            "label": "Ana Mendez (Wife)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Ana",
+            "lastName": "Mendez",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "BBVA Mexico",
+                "clabe": "012345678901234567",
+                "accountName": "Ana L. Mendez"
+            },
+            "linkedAccountId": "acc_003",
+            "isVerified": true,
+            "totalReceived": 31,
+            "totalAmountMXN": 370000
+        },
+        {
+            "id": "rec_mxn_002",
+            "label": "Eduardo Flores (Brother)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Eduardo",
+            "lastName": "Flores",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "Banorte",
+                "clabe": "072345678901234567",
+                "accountName": "Eduardo R. Flores"
+            },
+            "linkedAccountId": "acc_006",
+            "isVerified": true,
+            "totalReceived": 22,
+            "totalAmountMXN": 156000
+        },
+        {
+            "id": "rec_mxn_003",
+            "label": "Carmen Garcia (Mom)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Carmen",
+            "lastName": "Garcia",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "Santander Mexico",
+                "clabe": "014345678901234567",
+                "accountName": "Carmen V. Garcia"
+            },
+            "linkedAccountId": "acc_010",
+            "isVerified": true,
+            "totalReceived": 27,
+            "totalAmountMXN": 209000
+        },
+        {
+            "id": "rec_mxn_004",
+            "label": "Pedro Lopez (Dad)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Pedro",
+            "lastName": "Lopez",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "Citibanamex",
+                "clabe": "002345678901234567",
+                "accountName": "Pedro T. Lopez"
+            },
+            "linkedAccountId": "acc_013",
+            "isVerified": true,
+            "totalReceived": 35,
+            "totalAmountMXN": 363000
+        },
+        {
+            "id": "rec_mxn_005",
+            "label": "Sofia Hernandez (Sister)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Sofia",
+            "lastName": "Hernandez",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "HSBC Mexico",
+                "clabe": "021345678901234567",
+                "accountName": "Sofia M. Hernandez"
+            },
+            "linkedAccountId": "acc_017",
+            "isVerified": true,
+            "totalReceived": 15,
+            "totalAmountMXN": 95000
+        },
+        {
+            "id": "rec_mxn_006",
+            "label": "Miguel Ramirez (Brother)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Miguel",
+            "lastName": "Ramirez",
+            "payoutMethod": "codi",
+            "payoutDetails": {
+                "type": "codi",
+                "phoneNumber": "+525512345678",
+                "accountName": "Miguel A. Ramirez"
+            },
+            "linkedAccountId": "acc_023",
+            "isVerified": true,
+            "totalReceived": 8,
+            "totalAmountMXN": 41000
+        },
+        {
+            "id": "rec_mxn_007",
+            "label": "Isabel Rivera (Mom)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Isabel",
+            "lastName": "Rivera",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "spei",
+                "bankName": "Scotiabank Mexico",
+                "clabe": "044345678901234567",
+                "accountName": "Isabel G. Rivera"
+            },
+            "linkedAccountId": "acc_027",
+            "isVerified": true,
+            "totalReceived": 50,
+            "totalAmountMXN": 432000
+        },
+        {
+            "id": "rec_mxn_008",
+            "label": "Diego Mendez (Son)",
+            "country": "MX",
+            "currency": "MXN",
+            "firstName": "Diego",
+            "lastName": "Mendez",
+            "payoutMethod": "codi",
+            "payoutDetails": {
+                "type": "codi",
+                "phoneNumber": "+525523456789",
+                "accountName": "Diego F. Mendez"
+            },
+            "linkedAccountId": "acc_003",
+            "isVerified": true,
+            "totalReceived": 10,
+            "totalAmountMXN": 86000
+        },
+        {
+            "id": "rec_kes_001",
+            "label": "Grace Kamau (Mom)",
+            "country": "KE",
+            "currency": "KES",
+            "firstName": "Grace",
+            "lastName": "Kamau",
+            "payoutMethod": "mpesa",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "M-Pesa",
+                "mobileNumber": "+254712345678",
+                "accountName": "Grace W. Kamau"
+            },
+            "linkedAccountId": "acc_016",
+            "isVerified": true,
+            "totalReceived": 12,
+            "totalAmountKES": 467000
+        },
+        {
+            "id": "rec_kes_002",
+            "label": "James Njoroge (Dad)",
+            "country": "KE",
+            "currency": "KES",
+            "firstName": "James",
+            "lastName": "Njoroge",
+            "payoutMethod": "mpesa",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "M-Pesa",
+                "mobileNumber": "+254723456789",
+                "accountName": "James P. Njoroge"
+            },
+            "linkedAccountId": "acc_024",
+            "isVerified": true,
+            "totalReceived": 6,
+            "totalAmountKES": 234000
+        },
+        {
+            "id": "rec_kes_003",
+            "label": "Mercy Kamau (Sister)",
+            "country": "KE",
+            "currency": "KES",
+            "firstName": "Mercy",
+            "lastName": "Kamau",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "KCB Bank",
+                "accountNumber": "1234567890123",
+                "accountName": "Mercy A. Kamau",
+                "bankCode": "01"
+            },
+            "linkedAccountId": "acc_016",
+            "isVerified": true,
+            "totalReceived": 5,
+            "totalAmountKES": 195000
+        },
+        {
+            "id": "rec_kes_004",
+            "label": "David Njoroge (Brother)",
+            "country": "KE",
+            "currency": "KES",
+            "firstName": "David",
+            "lastName": "Njoroge",
+            "payoutMethod": "mpesa",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "M-Pesa",
+                "mobileNumber": "+254734567890",
+                "accountName": "David K. Njoroge"
+            },
+            "linkedAccountId": "acc_024",
+            "isVerified": true,
+            "totalReceived": 3,
+            "totalAmountKES": 117000
+        },
+        {
+            "id": "rec_ghs_001",
+            "label": "Abena Asante (Mom)",
+            "country": "GH",
+            "currency": "GHS",
+            "firstName": "Abena",
+            "lastName": "Asante",
+            "payoutMethod": "mtn_mobile_money",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "MTN Mobile Money",
+                "mobileNumber": "+233241234567",
+                "accountName": "Abena K. Asante"
+            },
+            "linkedAccountId": "acc_015",
+            "isVerified": true,
+            "totalReceived": 7,
+            "totalAmountGHS": 32760
+        },
+        {
+            "id": "rec_ghs_002",
+            "label": "Kwesi Mensah (Dad)",
+            "country": "GH",
+            "currency": "GHS",
+            "firstName": "Kwesi",
+            "lastName": "Mensah",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "GCB Bank",
+                "accountNumber": "0012345678",
+                "accountName": "Kwesi B. Mensah",
+                "bankCode": "GCB"
+            },
+            "linkedAccountId": "acc_020",
+            "isVerified": true,
+            "totalReceived": 13,
+            "totalAmountGHS": 60840
+        },
+        {
+            "id": "rec_ghs_003",
+            "label": "Ama Asante (Sister)",
+            "country": "GH",
+            "currency": "GHS",
+            "firstName": "Ama",
+            "lastName": "Asante",
+            "payoutMethod": "mtn_mobile_money",
+            "payoutDetails": {
+                "type": "mobile_money",
+                "provider": "MTN Mobile Money",
+                "mobileNumber": "+233252345678",
+                "accountName": "Ama F. Asante"
+            },
+            "linkedAccountId": "acc_015",
+            "isVerified": true,
+            "totalReceived": 4,
+            "totalAmountGHS": 18720
+        },
+        {
+            "id": "rec_ghs_004",
+            "label": "Yaw Mensah (Brother)",
+            "country": "GH",
+            "currency": "GHS",
+            "firstName": "Yaw",
+            "lastName": "Mensah",
+            "payoutMethod": "bank_transfer",
+            "payoutDetails": {
+                "type": "bank_transfer",
+                "bankName": "Ecobank Ghana",
+                "accountNumber": "0023456789",
+                "accountName": "Yaw D. Mensah",
+                "bankCode": "ECO"
+            },
+            "linkedAccountId": "acc_020",
+            "isVerified": true,
+            "totalReceived": 6,
+            "totalAmountGHS": 28080
+        }
+    ]
+}

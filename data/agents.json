@@ -1,0 +1,268 @@
+{
+    "agents": [
+        {
+            "id": "agent_001",
+            "name": "PersonalRemittanceAgent",
+            "description": "Miguel's personal agent for monthly family remittance to Philippines",
+            "type": "personal",
+            "ownerAccountId": "acc_001",
+            "cantonPartyId": "PersonalAgent-Miguel::1220abc",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 500,
+                    "maxDailyVolume": 500,
+                    "maxMonthlyVolume": 1500,
+                    "maxTotalVolume": 10000,
+                    "allowedCorridors": [
+                        "USD-PHP"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP"
+                    ],
+                    "requiresApprovalAbove": null
+                },
+                "expiresInDays": 365,
+                "description": "Monthly remittance to Maria Santos, Philippines"
+            },
+            "defaultPaymentTemplate": {
+                "intentTemplate": "Send {amount} USDC to Mom in Manila",
+                "recipientId": "rec_php_001",
+                "priority": "balanced"
+            },
+            "llmProvider": "anthropic",
+            "llmModel": "claude-haiku-4-5-20251001",
+            "systemPrompt": "You are a payment agent for Miguel Santos. You are authorized to send USDC to recipients in the Philippines only. Before initiating any payment, confirm the amount and recipient with the user. Never exceed $500 per transfer. Always use the cheapest route unless the user says it's urgent.",
+            "isActive": true,
+            "createdAt": "2026-02-01T09:00:00Z"
+        },
+        {
+            "id": "agent_002",
+            "name": "EnterprisePayrollAgent",
+            "description": "ACME Corp payroll agent — pays 12 contractors monthly across Philippines and Nigeria",
+            "type": "enterprise",
+            "ownerAccountId": "acc_003",
+            "cantonPartyId": "EnterpriseAgent-ACME::1220def",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 2000,
+                    "maxDailyVolume": 15000,
+                    "maxMonthlyVolume": 30000,
+                    "maxTotalVolume": 500000,
+                    "allowedCorridors": [
+                        "USD-PHP",
+                        "USD-NGN"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP",
+                        "NGN"
+                    ],
+                    "requiresApprovalAbove": 1500
+                },
+                "expiresInDays": 90,
+                "description": "ACME Corp monthly contractor payroll — Philippines and Nigeria"
+            },
+            "defaultPaymentTemplate": {
+                "intentTemplate": "Pay contractor {recipientId} their monthly fee of {amount} USDC",
+                "priority": "cost"
+            },
+            "llmProvider": "openai",
+            "llmModel": "gpt-4o",
+            "systemPrompt": "You are ACME Corp's payroll disbursement agent. You process monthly payments to contractors in Philippines and Nigeria. Payments above $1500 require explicit approval from the account owner before processing. Always batch when possible. Maintain a log of all payments initiated. Never deviate from the approved contractor list.",
+            "isActive": true,
+            "createdAt": "2026-01-15T08:00:00Z"
+        },
+        {
+            "id": "agent_003",
+            "name": "DAOTreasuryAgent",
+            "description": "Decentralized autonomous organization treasury agent for contributor payments",
+            "type": "dao",
+            "ownerAccountId": null,
+            "cantonPartyId": "DAOAgent-Treasury::1220ghi",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 5000,
+                    "maxDailyVolume": 25000,
+                    "maxMonthlyVolume": 100000,
+                    "maxTotalVolume": 1000000,
+                    "allowedCorridors": [
+                        "USD-PHP",
+                        "USD-NGN",
+                        "USD-MXN",
+                        "USD-KES"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP",
+                        "NGN",
+                        "MXN",
+                        "KES"
+                    ],
+                    "requiresApprovalAbove": 3000
+                },
+                "expiresInDays": 30,
+                "description": "DAO contributor compensation — monthly grant disbursements"
+            },
+            "llmProvider": "anthropic",
+            "llmModel": "claude-sonnet-4-6",
+            "systemPrompt": "You are a DAO treasury agent processing contributor compensation. All payments must reference a valid proposal ID. Payments above $3000 require a multisig approval before processing. Maintain transparent records of all disbursements. Never process payments to addresses not on the approved contributor list.",
+            "isActive": true,
+            "createdAt": "2026-02-10T12:00:00Z"
+        },
+        {
+            "id": "agent_004",
+            "name": "FreelancerPayoutAgent",
+            "description": "Platform agent for a freelance marketplace — pays workers on job completion",
+            "type": "platform",
+            "ownerAccountId": "acc_006",
+            "cantonPartyId": "FreelancerAgent::1220jkl",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 1000,
+                    "maxDailyVolume": 10000,
+                    "maxMonthlyVolume": 50000,
+                    "maxTotalVolume": 200000,
+                    "allowedCorridors": [
+                        "USD-PHP",
+                        "USD-NGN",
+                        "USD-MXN",
+                        "USD-GHS",
+                        "USD-KES"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP",
+                        "NGN",
+                        "MXN",
+                        "GHS",
+                        "KES"
+                    ],
+                    "requiresApprovalAbove": null
+                },
+                "expiresInDays": 180,
+                "description": "Automated worker payouts on job completion"
+            },
+            "llmProvider": "google",
+            "llmModel": "gemini-1.5-flash",
+            "systemPrompt": "You are a freelancer platform payout agent. When a job is marked complete and approved, initiate payment to the worker immediately. Use the fastest available route regardless of cost for amounts under $100. For amounts above $100, use balanced routing. Always include the job ID in the payment reference.",
+            "isActive": true,
+            "createdAt": "2026-01-20T10:00:00Z"
+        },
+        {
+            "id": "agent_005",
+            "name": "RecurringRemittanceAgent",
+            "description": "Automated weekly remittance agent — sends fixed amount every Friday",
+            "type": "personal",
+            "ownerAccountId": "acc_007",
+            "cantonPartyId": "RecurringAgent-Mark::1220mno",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 200,
+                    "maxDailyVolume": 200,
+                    "maxMonthlyVolume": 1000,
+                    "maxTotalVolume": 5000,
+                    "allowedCorridors": [
+                        "USD-PHP"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP"
+                    ],
+                    "requiresApprovalAbove": null
+                },
+                "expiresInDays": 52,
+                "description": "Weekly $150 to sister in Cebu, Philippines"
+            },
+            "defaultPaymentTemplate": {
+                "intentTemplate": "Send $150 USDC to sister in Cebu every Friday",
+                "recipientId": "rec_php_002",
+                "priority": "cost",
+                "schedule": {
+                    "frequency": "weekly",
+                    "dayOfWeek": "friday",
+                    "time": "09:00:00Z"
+                }
+            },
+            "llmProvider": "anthropic",
+            "llmModel": "claude-haiku-4-5-20251001",
+            "isActive": true,
+            "createdAt": "2026-02-05T08:00:00Z"
+        },
+        {
+            "id": "agent_006",
+            "name": "TestAgent-LimitsViolation",
+            "description": "Test agent for limit enforcement testing — intentionally set low limits",
+            "type": "test",
+            "ownerAccountId": "acc_001",
+            "cantonPartyId": "TestAgent-Limits::1220pqr",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 100,
+                    "maxDailyVolume": 200,
+                    "maxMonthlyVolume": 500,
+                    "maxTotalVolume": 1000,
+                    "allowedCorridors": [
+                        "USD-PHP"
+                    ],
+                    "allowedCurrencies": [
+                        "PHP"
+                    ],
+                    "requiresApprovalAbove": 50
+                },
+                "expiresInDays": 7,
+                "description": "TEST ONLY — low limits to test enforcement"
+            },
+            "isActive": true,
+            "_note": "USE THIS AGENT for testing limit enforcement. Any payment > $100 should fail. Any payment > $50 should create PendingApproval."
+        },
+        {
+            "id": "agent_007",
+            "name": "TestAgent-Expired",
+            "description": "Test agent for expiry testing",
+            "type": "test",
+            "ownerAccountId": "acc_002",
+            "cantonPartyId": "TestAgent-Expired::1220stu",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 1000,
+                    "maxDailyVolume": 5000,
+                    "maxMonthlyVolume": 20000,
+                    "maxTotalVolume": 100000,
+                    "allowedCorridors": [
+                        "USD-NGN"
+                    ],
+                    "allowedCurrencies": [
+                        "NGN"
+                    ],
+                    "requiresApprovalAbove": null
+                },
+                "expiresInDays": -1,
+                "description": "TEST ONLY — expired session"
+            },
+            "isActive": false,
+            "_note": "USE THIS AGENT for testing expired session rejection. All payments should fail with SESSION_EXPIRED."
+        },
+        {
+            "id": "agent_008",
+            "name": "TestAgent-WrongCorridor",
+            "description": "Test agent for corridor restriction testing",
+            "type": "test",
+            "ownerAccountId": "acc_005",
+            "cantonPartyId": "TestAgent-Corridor::1220vwx",
+            "sessionConfig": {
+                "limits": {
+                    "maxSingleTransfer": 1000,
+                    "maxDailyVolume": 5000,
+                    "maxMonthlyVolume": 20000,
+                    "maxTotalVolume": 100000,
+                    "allowedCorridors": [
+                        "USD-NGN"
+                    ],
+                    "allowedCurrencies": [
+                        "NGN"
+                    ],
+                    "requiresApprovalAbove": null
+                },
+                "expiresInDays": 90
+            },
+            "isActive": true,
+            "_note": "USE THIS AGENT for testing corridor restriction. Any attempt to send to PHP or MXN should fail with CORRIDOR_NOT_PERMITTED."
+        }
+    ]
+}

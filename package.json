@@ -1,0 +1,21 @@
+{
+  "name": "@papillae/fixtures",
+  "version": "0.1.0",
+  "description": "Seed data and fixtures for Papillae cross-border payment platform",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "seed-canton": "ts-node src/canton-seed.ts",
+    "generate-telemetry": "ts-node scripts/generate-telemetry.ts"
+  },
+  "dependencies": {
+    "@daml/ledger": "^2.10.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  },
+  "license": "MIT"
+}

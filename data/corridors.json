@@ -1,0 +1,136 @@
+{
+    "corridors": [
+        {
+            "id": "USD-PHP",
+            "sourceCurrency": "USD",
+            "destCurrency": "PHP",
+            "destCountry": "PH",
+            "displayName": "United States → Philippines",
+            "primaryPartner": "coinsph",
+            "fallbackPartner": null,
+            "currentFxRate": 56.42,
+            "spreadBps": 45,
+            "minTransferUSD": 10,
+            "maxTransferUSD": 5000,
+            "estimatedTimeMinutes": {
+                "min": 2,
+                "typical": 8,
+                "max": 30
+            },
+            "payoutMethods": [
+                "gcash",
+                "instapay",
+                "bank_transfer",
+                "cash_pickup"
+            ],
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.956,
+            "averageTimeMs24h": 487000
+        },
+        {
+            "id": "USD-NGN",
+            "sourceCurrency": "USD",
+            "destCurrency": "NGN",
+            "destCountry": "NG",
+            "displayName": "United States → Nigeria",
+            "primaryPartner": "yellowcard",
+            "fallbackPartner": null,
+            "currentFxRate": 1615.50,
+            "spreadBps": 60,
+            "minTransferUSD": 20,
+            "maxTransferUSD": 10000,
+            "estimatedTimeMinutes": {
+                "min": 5,
+                "typical": 20,
+                "max": 60
+            },
+            "payoutMethods": [
+                "bank_transfer"
+            ],
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.934,
+            "averageTimeMs24h": 1180000
+        },
+        {
+            "id": "USD-MXN",
+            "sourceCurrency": "USD",
+            "destCurrency": "MXN",
+            "destCountry": "MX",
+            "displayName": "United States → Mexico",
+            "primaryPartner": "bitso",
+            "fallbackPartner": null,
+            "currentFxRate": 17.28,
+            "spreadBps": 40,
+            "minTransferUSD": 10,
+            "maxTransferUSD": 10000,
+            "estimatedTimeMinutes": {
+                "min": 1,
+                "typical": 5,
+                "max": 20
+            },
+            "payoutMethods": [
+                "spei",
+                "codi"
+            ],
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.971,
+            "averageTimeMs24h": 298000
+        },
+        {
+            "id": "USD-KES",
+            "sourceCurrency": "USD",
+            "destCurrency": "KES",
+            "destCountry": "KE",
+            "displayName": "United States → Kenya",
+            "primaryPartner": "yellowcard",
+            "fallbackPartner": null,
+            "currentFxRate": 129.80,
+            "spreadBps": 65,
+            "minTransferUSD": 10,
+            "maxTransferUSD": 5000,
+            "estimatedTimeMinutes": {
+                "min": 3,
+                "typical": 15,
+                "max": 45
+            },
+            "payoutMethods": [
+                "mpesa",
+                "bank_transfer"
+            ],
+            "isActive": true,
+            "healthStatus": "degraded",
+            "successRate24h": 0.871,
+            "averageTimeMs24h": 920000,
+            "_note": "DEGRADED — 87.1% success rate, close to circuit breaker threshold"
+        },
+        {
+            "id": "USD-GHS",
+            "sourceCurrency": "USD",
+            "destCurrency": "GHS",
+            "destCountry": "GH",
+            "displayName": "United States → Ghana",
+            "primaryPartner": "yellowcard",
+            "fallbackPartner": null,
+            "currentFxRate": 15.62,
+            "spreadBps": 70,
+            "minTransferUSD": 10,
+            "maxTransferUSD": 3000,
+            "estimatedTimeMinutes": {
+                "min": 5,
+                "typical": 25,
+                "max": 60
+            },
+            "payoutMethods": [
+                "mtn_mobile_money",
+                "bank_transfer"
+            ],
+            "isActive": true,
+            "healthStatus": "healthy",
+            "successRate24h": 0.921,
+            "averageTimeMs24h": 1540000
+        }
+    ]
+}

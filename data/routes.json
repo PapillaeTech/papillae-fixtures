@@ -1,0 +1,1567 @@
+{
+    "routes": [
+        {
+            "id": "route_001",
+            "corridor": "USD-PHP",
+            "description": "ETH USDC → Polygon via CCTP → Coins.ph",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 60,
+            "totalLatencyMs": 165000,
+            "compositeSuccessRate": 0.9215,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "balanced",
+            "score": 0.81
+        },
+        {
+            "id": "route_002",
+            "corridor": "USD-PHP",
+            "description": "SOL USDC → Coins.ph direct (fastest)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 70,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.94
+                }
+            ],
+            "totalCostBps": 70,
+            "totalLatencyMs": 60000,
+            "compositeSuccessRate": 0.94,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "instapay",
+            "priority": "speed",
+            "score": 0.88
+        },
+        {
+            "id": "route_003",
+            "corridor": "USD-PHP",
+            "description": "ETH USDC → Wormhole → SOL → Coins.ph",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "wormhole",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 8,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                },
+                {
+                    "type": "swap",
+                    "protocol": "jupiter",
+                    "fromChain": "solana",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 3,
+                    "estimatedLatencyMs": 5000,
+                    "successRate": 0.99
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 66,
+            "totalLatencyMs": 305000,
+            "compositeSuccessRate": 0.857,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "cost",
+            "score": 0.71
+        },
+        {
+            "id": "route_004",
+            "corridor": "USD-PHP",
+            "description": "ETH USDC → Across → Polygon → Coins.ph (fallback)",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 12,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.89
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 67,
+            "totalLatencyMs": 210000,
+            "compositeSuccessRate": 0.8455,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.69
+        },
+        {
+            "id": "route_005",
+            "corridor": "USD-PHP",
+            "description": "DEGRADED — Stargate ETH→POL (low success)",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "stargate",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 15,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.72
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 70,
+            "totalLatencyMs": 420000,
+            "compositeSuccessRate": 0.684,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.41,
+            "circuitBreakerTripped": true
+        },
+        {
+            "id": "route_006",
+            "corridor": "USD-NGN",
+            "description": "ETH USDC → Polygon via CCTP → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 65,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.92
+                }
+            ],
+            "totalCostBps": 70,
+            "totalLatencyMs": 345000,
+            "compositeSuccessRate": 0.8924,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.77
+        },
+        {
+            "id": "route_007",
+            "corridor": "USD-NGN",
+            "description": "BASE USDC → Yellow Card (fast path)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 75,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 75,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.93,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "speed",
+            "score": 0.84
+        },
+        {
+            "id": "route_008",
+            "corridor": "USD-NGN",
+            "description": "ETH → Allbridge → SOL → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "allbridge",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.88
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 65,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.92
+                }
+            ],
+            "totalCostBps": 75,
+            "totalLatencyMs": 540000,
+            "compositeSuccessRate": 0.8096,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.62
+        },
+        {
+            "id": "route_009",
+            "corridor": "USD-MXN",
+            "description": "ETH USDC → Polygon via CCTP → Bitso SPEI",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 50,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 55,
+            "totalLatencyMs": 135000,
+            "compositeSuccessRate": 0.9312,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "balanced",
+            "score": 0.89
+        },
+        {
+            "id": "route_010",
+            "corridor": "USD-MXN",
+            "description": "BASE USDC → Bitso SPEI (fastest)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.97
+                }
+            ],
+            "totalCostBps": 55,
+            "totalLatencyMs": 60000,
+            "compositeSuccessRate": 0.97,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "speed",
+            "score": 0.94
+        },
+        {
+            "id": "route_011",
+            "corridor": "USD-PHP",
+            "description": "BASE USDC → Coins.ph GCash",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 60,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 60,
+            "totalLatencyMs": 90000,
+            "compositeSuccessRate": 0.95,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "balanced",
+            "score": 0.86
+        },
+        {
+            "id": "route_012",
+            "corridor": "USD-PHP",
+            "description": "POL USDC → Coins.ph InstaPay",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 52,
+                    "estimatedLatencyMs": 110000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 52,
+            "totalLatencyMs": 110000,
+            "compositeSuccessRate": 0.96,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "instapay",
+            "priority": "cost",
+            "score": 0.87
+        },
+        {
+            "id": "route_013",
+            "corridor": "USD-PHP",
+            "description": "ETH USDC → Wormhole → POL → Coins.ph BDO",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "wormhole",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 8,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 63,
+            "totalLatencyMs": 360000,
+            "compositeSuccessRate": 0.8463,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.68
+        },
+        {
+            "id": "route_014",
+            "corridor": "USD-PHP",
+            "description": "DEGRADED — Allbridge ETH→SOL→Coins.ph",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "allbridge",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.78
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 70,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.94
+                }
+            ],
+            "totalCostBps": 80,
+            "totalLatencyMs": 360000,
+            "compositeSuccessRate": 0.7332,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "cost",
+            "score": 0.45,
+            "circuitBreakerTripped": true
+        },
+        {
+            "id": "route_015",
+            "corridor": "USD-PHP",
+            "description": "ARB USDC → Across → POL → Coins.ph",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "arbitrum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.92
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 65,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.874,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "balanced",
+            "score": 0.76
+        },
+        {
+            "id": "route_016",
+            "corridor": "USD-PHP",
+            "description": "ETH → CCTP → Base → Coins.ph",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "base",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 60,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 65,
+            "totalLatencyMs": 135000,
+            "compositeSuccessRate": 0.9215,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "gcash",
+            "priority": "balanced",
+            "score": 0.82
+        },
+        {
+            "id": "route_017",
+            "corridor": "USD-PHP",
+            "description": "POL USDC → Coins.ph BDO bank",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 48,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.94
+                }
+            ],
+            "totalCostBps": 48,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.94,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.83
+        },
+        {
+            "id": "route_018",
+            "corridor": "USD-PHP",
+            "description": "SOL USDC → Coins.ph BDO bank (slow)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "coinsph",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "PHP",
+                    "estimatedCostBps": 45,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 45,
+            "totalLatencyMs": 240000,
+            "compositeSuccessRate": 0.93,
+            "offRampPartner": "coinsph",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.80
+        },
+        {
+            "id": "route_019",
+            "corridor": "USD-NGN",
+            "description": "POL USDC → Yellow Card GTBank",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 62,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 62,
+            "totalLatencyMs": 240000,
+            "compositeSuccessRate": 0.93,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.80
+        },
+        {
+            "id": "route_020",
+            "corridor": "USD-NGN",
+            "description": "ETH → CCTP → Base → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "base",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 75,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 80,
+            "totalLatencyMs": 225000,
+            "compositeSuccessRate": 0.9021,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.75
+        },
+        {
+            "id": "route_021",
+            "corridor": "USD-NGN",
+            "description": "DEGRADED — Wormhole ETH→SOL→Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "wormhole",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 8,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.82
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 65,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.92
+                }
+            ],
+            "totalCostBps": 73,
+            "totalLatencyMs": 480000,
+            "compositeSuccessRate": 0.7544,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.50,
+            "circuitBreakerTripped": true
+        },
+        {
+            "id": "route_022",
+            "corridor": "USD-NGN",
+            "description": "SOL USDC → Yellow Card Access Bank",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 68,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 68,
+            "totalLatencyMs": 300000,
+            "compositeSuccessRate": 0.91,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.74
+        },
+        {
+            "id": "route_023",
+            "corridor": "USD-NGN",
+            "description": "ARB → Across → POL → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "arbitrum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.92
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 62,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 72,
+            "totalLatencyMs": 300000,
+            "compositeSuccessRate": 0.8556,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.72
+        },
+        {
+            "id": "route_024",
+            "corridor": "USD-NGN",
+            "description": "ETH USDC → Yellow Card Zenith",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "ethereum",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 80,
+                    "estimatedLatencyMs": 360000,
+                    "successRate": 0.90
+                }
+            ],
+            "totalCostBps": 80,
+            "totalLatencyMs": 360000,
+            "compositeSuccessRate": 0.90,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.67
+        },
+        {
+            "id": "route_025",
+            "corridor": "USD-NGN",
+            "description": "BASE → Across → POL → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "base",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.91
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 62,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.93
+                }
+            ],
+            "totalCostBps": 72,
+            "totalLatencyMs": 300000,
+            "compositeSuccessRate": 0.8463,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.71
+        },
+        {
+            "id": "route_026",
+            "corridor": "USD-MXN",
+            "description": "POL USDC → Bitso SPEI",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 50,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 50,
+            "totalLatencyMs": 90000,
+            "compositeSuccessRate": 0.96,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "balanced",
+            "score": 0.91
+        },
+        {
+            "id": "route_027",
+            "corridor": "USD-MXN",
+            "description": "ETH → Across → POL → Bitso SPEI",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 12,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.89
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 50,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 62,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.8544,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "balanced",
+            "score": 0.74
+        },
+        {
+            "id": "route_028",
+            "corridor": "USD-MXN",
+            "description": "ETH → CCTP → Base → Bitso CoDi",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "base",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 55,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.97
+                }
+            ],
+            "totalCostBps": 60,
+            "totalLatencyMs": 105000,
+            "compositeSuccessRate": 0.9409,
+            "offRampPartner": "bitso",
+            "payoutMethod": "codi",
+            "priority": "speed",
+            "score": 0.88
+        },
+        {
+            "id": "route_029",
+            "corridor": "USD-MXN",
+            "description": "SOL USDC → Wormhole → POL → Bitso",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "wormhole",
+                    "fromChain": "solana",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 8,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 50,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 58,
+            "totalLatencyMs": 270000,
+            "compositeSuccessRate": 0.8736,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "cost",
+            "score": 0.73
+        },
+        {
+            "id": "route_030",
+            "corridor": "USD-MXN",
+            "description": "DEGRADED — Stargate ETH→POL→Bitso",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "stargate",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 15,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.72
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 50,
+                    "estimatedLatencyMs": 90000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 65,
+            "totalLatencyMs": 390000,
+            "compositeSuccessRate": 0.6912,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "cost",
+            "score": 0.42,
+            "circuitBreakerTripped": true
+        },
+        {
+            "id": "route_031",
+            "corridor": "USD-MXN",
+            "description": "ARB USDC → Across → POL → Bitso CoDi",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "across_protocol",
+                    "fromChain": "arbitrum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.92
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 52,
+                    "estimatedLatencyMs": 60000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 62,
+            "totalLatencyMs": 120000,
+            "compositeSuccessRate": 0.8832,
+            "offRampPartner": "bitso",
+            "payoutMethod": "codi",
+            "priority": "speed",
+            "score": 0.82
+        },
+        {
+            "id": "route_032",
+            "corridor": "USD-MXN",
+            "description": "BASE USDC → Bitso CoDi",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 58,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.96
+                }
+            ],
+            "totalCostBps": 58,
+            "totalLatencyMs": 45000,
+            "compositeSuccessRate": 0.96,
+            "offRampPartner": "bitso",
+            "payoutMethod": "codi",
+            "priority": "speed",
+            "score": 0.92
+        },
+        {
+            "id": "route_033",
+            "corridor": "USD-MXN",
+            "description": "ETH USDC → Bitso SPEI (direct, expensive)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "bitso",
+                    "fromChain": "ethereum",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "MXN",
+                    "estimatedCostBps": 85,
+                    "estimatedLatencyMs": 120000,
+                    "successRate": 0.95
+                }
+            ],
+            "totalCostBps": 85,
+            "totalLatencyMs": 120000,
+            "compositeSuccessRate": 0.95,
+            "offRampPartner": "bitso",
+            "payoutMethod": "spei",
+            "priority": "speed",
+            "score": 0.78
+        },
+        {
+            "id": "route_034",
+            "corridor": "USD-KES",
+            "description": "BASE USDC → Yellow Card M-Pesa",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 70,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.90
+                }
+            ],
+            "totalCostBps": 70,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.90,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mpesa",
+            "priority": "balanced",
+            "score": 0.77
+        },
+        {
+            "id": "route_035",
+            "corridor": "USD-KES",
+            "description": "ETH → CCTP → POL → Yellow Card M-Pesa",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 68,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.89
+                }
+            ],
+            "totalCostBps": 73,
+            "totalLatencyMs": 285000,
+            "compositeSuccessRate": 0.8633,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mpesa",
+            "priority": "cost",
+            "score": 0.70
+        },
+        {
+            "id": "route_036",
+            "corridor": "USD-KES",
+            "description": "POL USDC → Yellow Card bank transfer",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 65,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.88
+                }
+            ],
+            "totalCostBps": 65,
+            "totalLatencyMs": 300000,
+            "compositeSuccessRate": 0.88,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.72
+        },
+        {
+            "id": "route_037",
+            "corridor": "USD-KES",
+            "description": "SOL USDC → Yellow Card M-Pesa (fast)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 75,
+                    "estimatedLatencyMs": 150000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 75,
+            "totalLatencyMs": 150000,
+            "compositeSuccessRate": 0.91,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mpesa",
+            "priority": "speed",
+            "score": 0.79
+        },
+        {
+            "id": "route_038",
+            "corridor": "USD-KES",
+            "description": "DEGRADED — Allbridge ETH→SOL→YC M-Pesa",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "allbridge",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 10,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.80
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 75,
+                    "estimatedLatencyMs": 150000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 85,
+            "totalLatencyMs": 390000,
+            "compositeSuccessRate": 0.728,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mpesa",
+            "priority": "cost",
+            "score": 0.44,
+            "circuitBreakerTripped": true
+        },
+        {
+            "id": "route_039",
+            "corridor": "USD-KES",
+            "description": "ETH → CCTP → Base → Yellow Card M-Pesa",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "base",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "KES",
+                    "estimatedCostBps": 70,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.90
+                }
+            ],
+            "totalCostBps": 75,
+            "totalLatencyMs": 225000,
+            "compositeSuccessRate": 0.873,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mpesa",
+            "priority": "balanced",
+            "score": 0.74
+        },
+        {
+            "id": "route_040",
+            "corridor": "USD-GHS",
+            "description": "BASE USDC → Yellow Card MTN MoMo",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 72,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 72,
+            "totalLatencyMs": 180000,
+            "compositeSuccessRate": 0.91,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mtn_mobile_money",
+            "priority": "balanced",
+            "score": 0.78
+        },
+        {
+            "id": "route_041",
+            "corridor": "USD-GHS",
+            "description": "ETH → CCTP → POL → Yellow Card MTN",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "polygon",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 70,
+                    "estimatedLatencyMs": 300000,
+                    "successRate": 0.90
+                }
+            ],
+            "totalCostBps": 75,
+            "totalLatencyMs": 345000,
+            "compositeSuccessRate": 0.873,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mtn_mobile_money",
+            "priority": "cost",
+            "score": 0.69
+        },
+        {
+            "id": "route_042",
+            "corridor": "USD-GHS",
+            "description": "POL USDC → Yellow Card bank transfer",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "polygon",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 68,
+                    "estimatedLatencyMs": 360000,
+                    "successRate": 0.89
+                }
+            ],
+            "totalCostBps": 68,
+            "totalLatencyMs": 360000,
+            "compositeSuccessRate": 0.89,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "cost",
+            "score": 0.70
+        },
+        {
+            "id": "route_043",
+            "corridor": "USD-GHS",
+            "description": "SOL → Yellow Card MTN MoMo (fast)",
+            "hops": [
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 78,
+                    "estimatedLatencyMs": 150000,
+                    "successRate": 0.92
+                }
+            ],
+            "totalCostBps": 78,
+            "totalLatencyMs": 150000,
+            "compositeSuccessRate": 0.92,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mtn_mobile_money",
+            "priority": "speed",
+            "score": 0.80
+        },
+        {
+            "id": "route_044",
+            "corridor": "USD-GHS",
+            "description": "ETH → Wormhole → SOL → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "wormhole",
+                    "fromChain": "ethereum",
+                    "toChain": "solana",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 8,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "solana",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 78,
+                    "estimatedLatencyMs": 150000,
+                    "successRate": 0.92
+                }
+            ],
+            "totalCostBps": 86,
+            "totalLatencyMs": 330000,
+            "compositeSuccessRate": 0.8372,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "mtn_mobile_money",
+            "priority": "cost",
+            "score": 0.63
+        },
+        {
+            "id": "route_045",
+            "corridor": "USD-GHS",
+            "description": "ETH → CCTP → Base → Yellow Card bank",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "base",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "base",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "GHS",
+                    "estimatedCostBps": 72,
+                    "estimatedLatencyMs": 180000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 77,
+            "totalLatencyMs": 225000,
+            "compositeSuccessRate": 0.8827,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.74
+        },
+        {
+            "id": "route_046",
+            "corridor": "USD-PHP",
+            "description": "ETH → ETH USDC swap (same chain)",
+            "hops": [
+                {
+                    "type": "swap",
+                    "protocol": "uniswap_v3",
+                    "fromChain": "ethereum",
+                    "toChain": "ethereum",
+                    "fromToken": "USDT",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 3,
+                    "estimatedLatencyMs": 30000,
+                    "successRate": 0.98
+                }
+            ],
+            "totalCostBps": 3,
+            "totalLatencyMs": 30000,
+            "compositeSuccessRate": 0.98,
+            "offRampPartner": "none",
+            "payoutMethod": "none",
+            "priority": "balanced",
+            "score": 0.95
+        },
+        {
+            "id": "route_047",
+            "corridor": "USD-NGN",
+            "description": "SOL USDC → SOL swap (same chain)",
+            "hops": [
+                {
+                    "type": "swap",
+                    "protocol": "jupiter",
+                    "fromChain": "solana",
+                    "toChain": "solana",
+                    "fromToken": "USDT",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 2,
+                    "estimatedLatencyMs": 5000,
+                    "successRate": 0.99
+                }
+            ],
+            "totalCostBps": 2,
+            "totalLatencyMs": 5000,
+            "compositeSuccessRate": 0.99,
+            "offRampPartner": "none",
+            "payoutMethod": "none",
+            "priority": "speed",
+            "score": 0.97
+        },
+        {
+            "id": "route_048",
+            "corridor": "USD-MXN",
+            "description": "POL USDC → POL swap (same chain)",
+            "hops": [
+                {
+                    "type": "swap",
+                    "protocol": "quickswap",
+                    "fromChain": "polygon",
+                    "toChain": "polygon",
+                    "fromToken": "DAI",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 4,
+                    "estimatedLatencyMs": 15000,
+                    "successRate": 0.97
+                }
+            ],
+            "totalCostBps": 4,
+            "totalLatencyMs": 15000,
+            "compositeSuccessRate": 0.97,
+            "offRampPartner": "none",
+            "payoutMethod": "none",
+            "priority": "balanced",
+            "score": 0.95
+        },
+        {
+            "id": "route_049",
+            "corridor": "USD-PHP",
+            "description": "BASE → BASE swap (same chain)",
+            "hops": [
+                {
+                    "type": "swap",
+                    "protocol": "aerodrome",
+                    "fromChain": "base",
+                    "toChain": "base",
+                    "fromToken": "USDT",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 3,
+                    "estimatedLatencyMs": 10000,
+                    "successRate": 0.98
+                }
+            ],
+            "totalCostBps": 3,
+            "totalLatencyMs": 10000,
+            "compositeSuccessRate": 0.98,
+            "offRampPartner": "none",
+            "payoutMethod": "none",
+            "priority": "speed",
+            "score": 0.96
+        },
+        {
+            "id": "route_050",
+            "corridor": "USD-NGN",
+            "description": "ETH → CCTP → ARB → Yellow Card",
+            "hops": [
+                {
+                    "type": "bridge",
+                    "protocol": "circle_cctp",
+                    "fromChain": "ethereum",
+                    "toChain": "arbitrum",
+                    "fromToken": "USDC",
+                    "toToken": "USDC",
+                    "estimatedCostBps": 5,
+                    "estimatedLatencyMs": 45000,
+                    "successRate": 0.97
+                },
+                {
+                    "type": "offramp",
+                    "protocol": "yellowcard",
+                    "fromChain": "arbitrum",
+                    "toChain": "fiat",
+                    "fromToken": "USDC",
+                    "toToken": "NGN",
+                    "estimatedCostBps": 72,
+                    "estimatedLatencyMs": 240000,
+                    "successRate": 0.91
+                }
+            ],
+            "totalCostBps": 77,
+            "totalLatencyMs": 285000,
+            "compositeSuccessRate": 0.8827,
+            "offRampPartner": "yellowcard",
+            "payoutMethod": "bank_transfer",
+            "priority": "balanced",
+            "score": 0.73
+        }
+    ]
+}

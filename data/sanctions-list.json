@@ -1,0 +1,124 @@
+{
+    "sanctionsList": [
+        {
+            "address": "0xSANCTIONED000000000000000000000000000001",
+            "chain": "ethereum",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY ALPHA",
+            "entityId": "SDN_TEST_001",
+            "addedAt": "2024-01-15T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000002",
+            "chain": "ethereum",
+            "list": "UN_CONSOLIDATED",
+            "entityName": "TEST SANCTIONED ENTITY BETA",
+            "entityId": "UN_TEST_001",
+            "addedAt": "2024-03-22T00:00:00Z"
+        },
+        {
+            "address": "SANCTIONED_SOL_ADDRESS_111111111111111111",
+            "chain": "solana",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY GAMMA (SOLANA)",
+            "entityId": "SDN_TEST_SOL_001",
+            "addedAt": "2024-06-01T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000003",
+            "chain": "polygon",
+            "list": "EU_SANCTIONS",
+            "entityName": "TEST SANCTIONED ENTITY DELTA",
+            "entityId": "EU_TEST_001",
+            "addedAt": "2024-09-10T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000004",
+            "chain": "ethereum",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY EPSILON",
+            "entityId": "SDN_TEST_002",
+            "addedAt": "2024-02-20T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000005",
+            "chain": "ethereum",
+            "list": "HMRC_HMT",
+            "entityName": "TEST SANCTIONED ENTITY ZETA",
+            "entityId": "HMT_TEST_001",
+            "addedAt": "2024-04-15T00:00:00Z"
+        },
+        {
+            "address": "SANCTIONED_SOL_ADDRESS_222222222222222222",
+            "chain": "solana",
+            "list": "UN_CONSOLIDATED",
+            "entityName": "TEST SANCTIONED ENTITY ETA (SOLANA)",
+            "entityId": "UN_TEST_SOL_001",
+            "addedAt": "2024-07-01T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000006",
+            "chain": "polygon",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY THETA",
+            "entityId": "SDN_TEST_003",
+            "addedAt": "2024-05-10T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000007",
+            "chain": "ethereum",
+            "list": "EU_SANCTIONS",
+            "entityName": "TEST SANCTIONED ENTITY IOTA",
+            "entityId": "EU_TEST_002",
+            "addedAt": "2024-08-22T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000008",
+            "chain": "polygon",
+            "list": "HMRC_HMT",
+            "entityName": "TEST SANCTIONED ENTITY KAPPA",
+            "entityId": "HMT_TEST_002",
+            "addedAt": "2024-10-01T00:00:00Z"
+        },
+        {
+            "address": "SANCTIONED_SOL_ADDRESS_333333333333333333",
+            "chain": "solana",
+            "list": "EU_SANCTIONS",
+            "entityName": "TEST SANCTIONED ENTITY LAMBDA (SOLANA)",
+            "entityId": "EU_TEST_SOL_001",
+            "addedAt": "2024-11-15T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED000000000000000000000000000009",
+            "chain": "ethereum",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY MU",
+            "entityId": "SDN_TEST_004",
+            "addedAt": "2024-06-30T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED00000000000000000000000000000A",
+            "chain": "ethereum",
+            "list": "UN_CONSOLIDATED",
+            "entityName": "TEST SANCTIONED ENTITY NU",
+            "entityId": "UN_TEST_002",
+            "addedAt": "2024-12-01T00:00:00Z"
+        },
+        {
+            "address": "0xSANCTIONED00000000000000000000000000000B",
+            "chain": "polygon",
+            "list": "OFAC_SDN",
+            "entityName": "TEST SANCTIONED ENTITY XI",
+            "entityId": "SDN_TEST_005",
+            "addedAt": "2025-01-15T00:00:00Z"
+        },
+        {
+            "address": "SANCTIONED_SOL_ADDRESS_444444444444444444",
+            "chain": "solana",
+            "list": "HMRC_HMT",
+            "entityName": "TEST SANCTIONED ENTITY OMICRON (SOLANA)",
+            "entityId": "HMT_TEST_SOL_001",
+            "addedAt": "2025-02-01T00:00:00Z"
+        }
+    ]
+}

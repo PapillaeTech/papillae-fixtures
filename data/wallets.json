@@ -1,0 +1,718 @@
+{
+    "wallets": [
+        {
+            "id": "wallet_eth_001",
+            "chain": "ethereum",
+            "address": "0x4a9e8f2c1d3b7e6a9f0c4d2b8e1a3f7c9d0e5b2a",
+            "label": "Miguel Santos - Primary",
+            "accountId": "acc_001",
+            "balance": {
+                "USDC": "850.00",
+                "ETH": "0.12"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-10T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_002",
+            "chain": "ethereum",
+            "address": "0x7c3da8f1e4b2c6d9a0f3e8b5c1d4a7f0e2b9c6d3",
+            "label": "Adaeze Okonkwo - Primary",
+            "accountId": "acc_002",
+            "balance": {
+                "USDC": "320.00",
+                "ETH": "0.05"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-18T10:30:00Z"
+        },
+        {
+            "id": "wallet_pol_001",
+            "chain": "polygon",
+            "address": "0x9f1cb3e5a7d2f4c8b0e6a3d9c2f7b4e1a8d5c2f9",
+            "label": "Carlos Mendez - Polygon",
+            "accountId": "acc_003",
+            "balance": {
+                "USDC": "2400.00",
+                "MATIC": "45.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-12-01T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_001",
+            "chain": "solana",
+            "address": "7xKzP9mN3qR8sT2vW5yA6bC1dE4fG7hJ0kL3mN6pQ",
+            "label": "Jennifer Reyes - Solana",
+            "accountId": "acc_004",
+            "balance": {
+                "USDC": "150.00",
+                "SOL": "1.8"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-28T12:00:00Z"
+        },
+        {
+            "id": "wallet_base_001",
+            "chain": "base",
+            "address": "0x2b7ac4f8e1d3b6a9f2e5c8b1d4a7f0e3c6b9d2a5",
+            "label": "Emeka Eze - Base",
+            "accountId": "acc_005",
+            "balance": {
+                "USDC": "780.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-22T14:00:00Z"
+        },
+        {
+            "id": "wallet_eth_003",
+            "chain": "ethereum",
+            "address": "0x3a2c8f1e5b7d4a9f2c6e0b3d8a1f4c7e9b2d5a8f",
+            "label": "Rosa Flores - Primary",
+            "accountId": "acc_006",
+            "balance": {
+                "USDC": "1200.00",
+                "ETH": "0.08"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-11-15T09:00:00Z"
+        },
+        {
+            "id": "wallet_pol_002",
+            "chain": "polygon",
+            "address": "0x6d4e8f2a1c3b5d7f9a0e2c4b6d8f1a3c5e7b9d0a",
+            "label": "Mark Dela Cruz - Polygon",
+            "accountId": "acc_007",
+            "balance": {
+                "USDC": "420.00",
+                "MATIC": "12.5"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-30T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_004",
+            "chain": "ethereum",
+            "address": "0xa1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0",
+            "label": "Grace Villanueva - Primary",
+            "accountId": "acc_008",
+            "balance": {
+                "USDC": "950.00",
+                "ETH": "0.15"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-16T07:00:00Z"
+        },
+        {
+            "id": "wallet_sol_002",
+            "chain": "solana",
+            "address": "8yLaQ0nM4rS9tU3wX6zA7cD2eF5gH8iK1lO4pR7sT",
+            "label": "Oluwaseun Adeyemi - Solana",
+            "accountId": "acc_009",
+            "balance": {
+                "USDC": "280.00",
+                "SOL": "2.1"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-20T09:00:00Z"
+        },
+        {
+            "id": "wallet_pol_003",
+            "chain": "polygon",
+            "address": "0xc3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2",
+            "label": "Maria Garcia - Polygon",
+            "accountId": "acc_010",
+            "balance": {
+                "USDC": "1800.00",
+                "MATIC": "30.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-12-10T10:00:00Z"
+        },
+        {
+            "id": "wallet_base_002",
+            "chain": "base",
+            "address": "0xd4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3",
+            "label": "Daniel Cruz - Base",
+            "accountId": "acc_011",
+            "balance": {
+                "USDC": "100.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-03T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_005",
+            "chain": "ethereum",
+            "address": "0xe5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4",
+            "label": "Chidinma Nwosu - Primary",
+            "accountId": "acc_012",
+            "balance": {
+                "USDC": "550.00",
+                "ETH": "0.06"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-26T11:00:00Z"
+        },
+        {
+            "id": "wallet_arb_001",
+            "chain": "arbitrum",
+            "address": "0xf6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5",
+            "label": "Alejandro Lopez - Arbitrum",
+            "accountId": "acc_013",
+            "balance": {
+                "USDC": "3200.00",
+                "ETH": "0.25"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-11-20T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_003",
+            "chain": "solana",
+            "address": "9zMbR1oN5sT0uV4xY7aB8cD3eF6gH9iK2lP5qS8tU",
+            "label": "Paolo Ramos - Solana",
+            "accountId": "acc_014",
+            "balance": {
+                "USDC": "200.00",
+                "SOL": "1.2"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-29T09:00:00Z"
+        },
+        {
+            "id": "wallet_eth_006",
+            "chain": "ethereum",
+            "address": "0xb8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7",
+            "label": "Kwame Asante - Primary",
+            "accountId": "acc_015",
+            "balance": {
+                "USDC": "400.00",
+                "ETH": "0.04"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-28T10:00:00Z"
+        },
+        {
+            "id": "wallet_pol_004",
+            "chain": "polygon",
+            "address": "0xc9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8",
+            "label": "Wanjiku Kamau - Polygon",
+            "accountId": "acc_016",
+            "balance": {
+                "USDC": "620.00",
+                "MATIC": "18.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-23T08:00:00Z"
+        },
+        {
+            "id": "wallet_base_003",
+            "chain": "base",
+            "address": "0xd0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9",
+            "label": "Ricardo Hernandez - Base",
+            "accountId": "acc_017",
+            "balance": {
+                "USDC": "900.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-12T09:00:00Z"
+        },
+        {
+            "id": "wallet_eth_007",
+            "chain": "ethereum",
+            "address": "0xe1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0",
+            "label": "Divine Okoro - Primary",
+            "accountId": "acc_018",
+            "balance": {
+                "USDC": "180.00",
+                "ETH": "0.02"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-06T11:00:00Z"
+        },
+        {
+            "id": "wallet_sol_004",
+            "chain": "solana",
+            "address": "AaNcS2pO6tT1vV5xW8bY9dZ0eA4fG7hI3jK6lM9nP",
+            "label": "Anna Bautista - Solana",
+            "accountId": "acc_019",
+            "balance": {
+                "USDC": "350.00",
+                "SOL": "1.5"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-18T10:00:00Z"
+        },
+        {
+            "id": "wallet_pol_005",
+            "chain": "polygon",
+            "address": "0xa3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2",
+            "label": "Kofi Mensah - Polygon",
+            "accountId": "acc_020",
+            "balance": {
+                "USDC": "680.00",
+                "MATIC": "22.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-20T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_008",
+            "chain": "ethereum",
+            "address": "0xb4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3",
+            "label": "Rachel Santos - Primary",
+            "accountId": "acc_021",
+            "balance": {
+                "USDC": "250.00",
+                "ETH": "0.03"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-08T10:00:00Z"
+        },
+        {
+            "id": "wallet_arb_002",
+            "chain": "arbitrum",
+            "address": "0xc5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4",
+            "label": "Samuel Okafor - Arbitrum",
+            "accountId": "acc_022",
+            "balance": {
+                "USDC": "2800.00",
+                "ETH": "0.20"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-12-15T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_009",
+            "chain": "ethereum",
+            "address": "0xd6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5",
+            "label": "Lucia Ramirez - Primary",
+            "accountId": "acc_023",
+            "balance": {
+                "USDC": "450.00",
+                "ETH": "0.07"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-16T09:00:00Z"
+        },
+        {
+            "id": "wallet_base_004",
+            "chain": "base",
+            "address": "0xe7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+            "label": "Peter Njoroge - Base",
+            "accountId": "acc_024",
+            "balance": {
+                "USDC": "370.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-25T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_005",
+            "chain": "solana",
+            "address": "BbOdT3qP7uU2wW6xX9cZ0eA1fB5gC8hD4iE7jF0kG",
+            "label": "Kevin Martinez - Solana",
+            "accountId": "acc_025",
+            "balance": {
+                "USDC": "1100.00",
+                "SOL": "3.2"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-12T10:00:00Z"
+        },
+        {
+            "id": "wallet_eth_010",
+            "chain": "ethereum",
+            "address": "0xa9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8",
+            "label": "Blessing Umeh - Primary",
+            "accountId": "acc_026",
+            "balance": {
+                "USDC": "130.00",
+                "ETH": "0.01"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-01T08:00:00Z"
+        },
+        {
+            "id": "wallet_pol_006",
+            "chain": "polygon",
+            "address": "0xb0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+            "label": "Jose Rivera - Polygon",
+            "accountId": "acc_027",
+            "balance": {
+                "USDC": "4500.00",
+                "MATIC": "55.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2025-12-20T09:00:00Z"
+        },
+        {
+            "id": "wallet_eth_011",
+            "chain": "ethereum",
+            "address": "0x1122334455667788990011223344556677889900",
+            "label": "Grace V - Secondary",
+            "accountId": "acc_008",
+            "balance": {
+                "USDC": "200.00",
+                "ETH": "0.01"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-20T09:00:00Z"
+        },
+        {
+            "id": "wallet_pol_007",
+            "chain": "polygon",
+            "address": "0x2233445566778899001122334455667788990011",
+            "label": "Oluwaseun A - Polygon",
+            "accountId": "acc_009",
+            "balance": {
+                "USDC": "150.00",
+                "MATIC": "5.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-25T10:00:00Z"
+        },
+        {
+            "id": "wallet_arb_003",
+            "chain": "arbitrum",
+            "address": "0x3344556677889900112233445566778899001122",
+            "label": "Maria Garcia - Arbitrum",
+            "accountId": "acc_010",
+            "balance": {
+                "USDC": "600.00",
+                "ETH": "0.05"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-05T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_006",
+            "chain": "solana",
+            "address": "CcPeU4rQ8vV3xX7yY0dA1eB2fC6gD9hE5iF8jG1kH",
+            "label": "Daniel Cruz - Solana",
+            "accountId": "acc_011",
+            "balance": {
+                "USDC": "50.00",
+                "SOL": "0.5"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-05T09:00:00Z"
+        },
+        {
+            "id": "wallet_eth_012",
+            "chain": "ethereum",
+            "address": "0x4455667788990011223344556677889900112233",
+            "label": "Chidinma N - Secondary",
+            "accountId": "acc_012",
+            "balance": {
+                "USDC": "100.00",
+                "ETH": "0.02"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-30T10:00:00Z"
+        },
+        {
+            "id": "wallet_base_005",
+            "chain": "base",
+            "address": "0x5566778899001122334455667788990011223344",
+            "label": "Alejandro L - Base",
+            "accountId": "acc_013",
+            "balance": {
+                "USDC": "1500.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-01T08:00:00Z"
+        },
+        {
+            "id": "wallet_pol_008",
+            "chain": "polygon",
+            "address": "0x6677889900112233445566778899001122334455",
+            "label": "Paolo Ramos - Polygon",
+            "accountId": "acc_014",
+            "balance": {
+                "USDC": "300.00",
+                "MATIC": "10.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-01T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_013",
+            "chain": "ethereum",
+            "address": "0x7788990011223344556677889900112233445566",
+            "label": "Kwame A - Secondary",
+            "accountId": "acc_015",
+            "balance": {
+                "USDC": "200.00",
+                "ETH": "0.03"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-01T09:00:00Z"
+        },
+        {
+            "id": "wallet_sol_007",
+            "chain": "solana",
+            "address": "DdQfV5sR9wW4yY8zZ1eB2fC3gD7hE0iF6jG2kH9lI",
+            "label": "Wanjiku K - Solana",
+            "accountId": "acc_016",
+            "balance": {
+                "USDC": "280.00",
+                "SOL": "1.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-26T08:00:00Z"
+        },
+        {
+            "id": "wallet_arb_004",
+            "chain": "arbitrum",
+            "address": "0x8899001122334455667788990011223344556677",
+            "label": "Ricardo H - Arbitrum",
+            "accountId": "acc_017",
+            "balance": {
+                "USDC": "750.00",
+                "ETH": "0.08"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-15T08:00:00Z"
+        },
+        {
+            "id": "wallet_pol_009",
+            "chain": "polygon",
+            "address": "0x9900112233445566778899001122334455667788",
+            "label": "Divine O - Polygon",
+            "accountId": "acc_018",
+            "balance": {
+                "USDC": "80.00",
+                "MATIC": "3.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-08T08:00:00Z"
+        },
+        {
+            "id": "wallet_base_006",
+            "chain": "base",
+            "address": "0x0011223344556677889900112233445566778899",
+            "label": "Anna B - Base",
+            "accountId": "acc_019",
+            "balance": {
+                "USDC": "500.00"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-20T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_014",
+            "chain": "ethereum",
+            "address": "0x1234abcd5678ef901234abcd5678ef901234abcd",
+            "label": "Kofi M - Secondary",
+            "accountId": "acc_020",
+            "balance": {
+                "USDC": "300.00",
+                "ETH": "0.04"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-22T09:00:00Z"
+        },
+        {
+            "id": "wallet_sol_008",
+            "chain": "solana",
+            "address": "EeRgW6tS0xX5zZ9aA2fC3gD4hE8iF1jG7kH3lI0mJ",
+            "label": "Rachel S - Solana",
+            "accountId": "acc_021",
+            "balance": {
+                "USDC": "100.00",
+                "SOL": "0.8"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-02-10T08:00:00Z"
+        },
+        {
+            "id": "wallet_pol_010",
+            "chain": "polygon",
+            "address": "0x5678ef901234abcd5678ef901234abcd5678ef90",
+            "label": "Samuel O - Polygon",
+            "accountId": "acc_022",
+            "balance": {
+                "USDC": "1200.00",
+                "MATIC": "35.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-01T08:00:00Z"
+        },
+        {
+            "id": "wallet_arb_005",
+            "chain": "arbitrum",
+            "address": "0xabcd1234ef5678ab1234cd5678ef9012ab34cd56",
+            "label": "Lucia R - Arbitrum",
+            "accountId": "acc_023",
+            "balance": {
+                "USDC": "350.00",
+                "ETH": "0.04"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-18T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_009",
+            "chain": "solana",
+            "address": "FfShX7uT1yY6aA0bB3gD4hE5iF9jG2kH8lI4mJ1nK",
+            "label": "Peter N - Solana",
+            "accountId": "acc_024",
+            "balance": {
+                "USDC": "250.00",
+                "SOL": "1.2"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-27T08:00:00Z"
+        },
+        {
+            "id": "wallet_sol_010",
+            "chain": "solana",
+            "address": "GgTiY8vU2zZ7bB1cC4hE5iF6jG0kH3lI9mJ5nK2oL",
+            "label": "Kevin M - Solana Alt",
+            "accountId": "acc_025",
+            "balance": {
+                "USDC": "400.00",
+                "SOL": "2.0"
+            },
+            "isActive": true,
+            "isFlagged": false,
+            "createdAt": "2026-01-15T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_flagged_001",
+            "chain": "ethereum",
+            "address": "0xDEADBEEF1234567890abcdef1234567890abcdef",
+            "label": "FLAGGED - High Velocity",
+            "accountId": "acc_aml_001",
+            "balance": {
+                "USDC": "9800.00"
+            },
+            "isActive": true,
+            "isFlagged": true,
+            "flagReason": "HIGH_VELOCITY_STRUCTURING",
+            "chainalysisScore": 82,
+            "createdAt": "2026-01-06T08:00:00Z"
+        },
+        {
+            "id": "wallet_eth_flagged_002",
+            "chain": "ethereum",
+            "address": "0xBAD1ADDR5678901234abcdef5678901234abcdef",
+            "label": "FLAGGED - Mixer Exposure",
+            "accountId": "acc_aml_002",
+            "balance": {
+                "USDC": "600.00"
+            },
+            "isActive": true,
+            "isFlagged": true,
+            "flagReason": "MIXER_EXPOSURE",
+            "chainalysisScore": 74,
+            "createdAt": "2026-01-28T11:00:00Z"
+        },
+        {
+            "id": "wallet_eth_flagged_003",
+            "chain": "ethereum",
+            "address": "0xCAFEBABE9876543210fedcba9876543210fedcba",
+            "label": "FLAGGED - Round Tripping",
+            "accountId": "acc_aml_003",
+            "balance": {
+                "USDC": "5200.00"
+            },
+            "isActive": true,
+            "isFlagged": true,
+            "flagReason": "ROUND_TRIPPING",
+            "chainalysisScore": 79,
+            "createdAt": "2026-01-10T07:00:00Z"
+        },
+        {
+            "id": "wallet_pol_flagged_001",
+            "chain": "polygon",
+            "address": "0xFAKEFLAG1111111111111111111111111111111111",
+            "label": "FLAGGED - Darknet Exposure",
+            "accountId": null,
+            "balance": {
+                "USDC": "0.00"
+            },
+            "isActive": true,
+            "isFlagged": true,
+            "flagReason": "DARKNET_EXPOSURE",
+            "chainalysisScore": 91,
+            "createdAt": "2025-06-01T00:00:00Z"
+        },
+        {
+            "id": "wallet_eth_sanctions_001",
+            "chain": "ethereum",
+            "address": "0xSANCTIONED000000000000000000000000000001",
+            "label": "SANCTIONED - OFAC SDN",
+            "accountId": null,
+            "balance": {
+                "USDC": "0.00"
+            },
+            "isActive": false,
+            "isFlagged": true,
+            "flagReason": "OFAC_SDN_MATCH",
+            "sanctionsListMatch": "OFAC_SDN",
+            "createdAt": "2024-06-01T00:00:00Z"
+        },
+        {
+            "id": "wallet_eth_sanctions_002",
+            "chain": "ethereum",
+            "address": "0xSANCTIONED000000000000000000000000000002",
+            "label": "SANCTIONED - UN Consolidated",
+            "accountId": null,
+            "balance": {
+                "USDC": "0.00"
+            },
+            "isActive": false,
+            "isFlagged": true,
+            "flagReason": "UN_SANCTIONS_MATCH",
+            "sanctionsListMatch": "UN_CONSOLIDATED",
+            "createdAt": "2024-03-22T00:00:00Z"
+        }
+    ]
+}
